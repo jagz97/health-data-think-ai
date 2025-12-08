@@ -2,6 +2,10 @@
 
 <div align="center">
 
+### 📹 [Watch Demo Video](https://youtu.be/4feq3W65iZQ) | 📄 [Design Document](./design_doc.pdf)
+
+---
+
 ![Health Data Aggregator](https://img.shields.io/badge/Health-Data%20Aggregator-blue)
 ![Python](https://img.shields.io/badge/Python-3.13-green)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue)
